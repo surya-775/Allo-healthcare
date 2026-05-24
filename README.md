@@ -1,1 +1,1 @@
-https://allo-healthcare-dq635fwia-surya-775s-projects.vercel.app
+https://allo-healthcare-gqu197aad-surya-775s-projects.vercel.app/
